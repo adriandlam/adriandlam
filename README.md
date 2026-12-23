@@ -1,8 +1,8 @@
 # Adrian Lam
 
-Member of technical staff at Mecka AI and math student at UBC.
+Member of technical staff at Mecka and math student at UBC.
 
-I work at [Mecka AI](https://mecka.ai), which builds data and deployment infrastructure for robots.
+I work at [Mecka](https://mecka.ai), which builds data and deployment infrastructure for robots.
 
 Before that, I was a software engineer on the AI Gateway team at [Cloudflare](https://cloudflare.com) in Austin, TX.
 
