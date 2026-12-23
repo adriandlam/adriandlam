@@ -1,8 +1,10 @@
 # Adrian Lam
 
-Software engineer and math student at UBC.
+Member of technical staff at Mecka AI and math student at UBC.
 
-Most recently, I was a software engineer on the AI Gateway team at [Cloudflare](https://cloudflare.com) in Austin, TX.
+I work at [Mecka AI](https://mecka.ai), which builds data and deployment infrastructure for robots.
+
+Before that, I was a software engineer on the AI Gateway team at [Cloudflare](https://cloudflare.com) in Austin, TX.
 
 Previously, I was a core maintainer of the [Workflow SDK](https://workflow-sdk.dev) at [Vercel](https://vercel.com), where I built its SvelteKit, Express and Astro integrations and [wrote about how they work](https://vercel.com/blog/inside-workflow-devkit-how-framework-integrations-work).
 
